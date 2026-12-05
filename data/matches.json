@@ -1,0 +1,107 @@
+{
+  "teams": [
+    {
+      "id": "tigers",
+      "name": "Street Tigers",
+      "shortName": "Tigers",
+      "nickname": "The fearless hitters",
+      "emoji": "🐯",
+      "color": "#d58a35",
+      "softColor": "#fff1df"
+    },
+    {
+      "id": "strikers",
+      "name": "Power Strikers",
+      "shortName": "Strikers",
+      "nickname": "The power players",
+      "emoji": "⚡",
+      "color": "#5476bd",
+      "softColor": "#eaf0ff"
+    },
+    {
+      "id": "warriors",
+      "name": "Gully Warriors",
+      "shortName": "Warriors",
+      "nickname": "The street specialists",
+      "emoji": "🛡️",
+      "color": "#9a68b5",
+      "softColor": "#f3eafd"
+    },
+    {
+      "id": "kings",
+      "name": "Royal Kings",
+      "shortName": "Kings",
+      "nickname": "The royal challengers",
+      "emoji": "👑",
+      "color": "#c16a61",
+      "softColor": "#ffeded"
+    },
+    {
+      "id": "eagles",
+      "name": "Flying Eagles",
+      "shortName": "Eagles",
+      "nickname": "Waiting for their first match",
+      "emoji": "🦅",
+      "color": "#398b79",
+      "softColor": "#e5f5ef"
+    }
+  ],
+  "matches": [
+    {
+      "id": 1,
+      "teamA": "tigers",
+      "teamB": "strikers",
+      "scoreA": 78,
+      "scoreB": 65
+    },
+    {
+      "id": 2,
+      "teamA": "warriors",
+      "teamB": "kings",
+      "scoreA": 91,
+      "scoreB": 91
+    },
+    {
+      "id": 3,
+      "teamA": "tigers",
+      "teamB": "warriors",
+      "scoreA": 62,
+      "scoreB": 70
+    },
+    {
+      "id": 4,
+      "teamA": "strikers",
+      "teamB": "kings",
+      "scoreA": 88,
+      "scoreB": 72
+    },
+    {
+      "id": 5,
+      "teamA": "tigers",
+      "teamB": "kings",
+      "scoreA": 55,
+      "scoreB": 61
+    },
+    {
+      "id": 6,
+      "teamA": "strikers",
+      "teamB": "warriors",
+      "scoreA": 74,
+      "scoreB": 80
+    },
+    {
+      "id": 7,
+      "teamA": "warriors",
+      "teamB": "tigers",
+      "scoreA": 69,
+      "scoreB": 69
+    },
+    {
+      "id": 8,
+      "teamA": "kings",
+      "teamB": "strikers",
+      "scoreA": null,
+      "scoreB": 83
+    }
+  ]
+}
