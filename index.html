@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Street Cricket Championship tournament standings and match results.">
+  <title>Street Cricket Championship</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Street Cricket Championship home">
+        <span class="brand-mark">🏏</span>
+        <span>Gully<span class="brand-light">League</span></span>
+      </a>
+      <span class="season-tag"><span class="live-dot"></span> SEASON 2026</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">THE NEIGHBOURHOOD SHOWDOWN</p>
+          <h1>Street Cricket<br><span>Championship.</span></h1>
+          <p class="hero-description">Every run counts. Every match matters. Follow the race to the top.</p>
+          <a class="hero-link" href="#standings">Explore standings <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-circle circle-one"></div>
+          <div class="hero-circle circle-two"></div>
+          <div class="hero-ball">🏏</div>
+          <span class="art-caption">PLAY<br>YOUR<br>GAME.</span>
+        </div>
+      </section>
+
+      <section class="welcome-strip" id="welcomeStrip" hidden>
+        <div>
+          <p class="welcome-kicker">WELCOME TO THE LEAGUE</p>
+          <h2>Hello, <span id="visitorName">Player</span>!</h2>
+          <p class="welcome-subtitle">Your team is ready. Let’s see where they stand.</p>
+        </div>
+        <button class="text-button" id="editPreferences" type="button">Edit preferences</button>
+      </section>
+
+      <section class="section-block" id="standings">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE RACE FOR THE TOP</p>
+            <h2>League standings</h2>
+          </div>
+          <span class="updated-label"><span class="status-dot"></span> Tournament table</span>
+        </div>
+
+        <div class="table-card">
+          <div class="table-intro">
+            <div>
+              <h3>Points table</h3>
+              <p>Rankings update from the match data.</p>
+            </div>
+            <span class="points-rule">WIN <b>2 PTS</b> &nbsp; TIE <b>1 PT</b></span>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col" class="rank-col">#</th>
+                  <th scope="col" class="team-col">TEAM</th>
+                  <th scope="col">P</th>
+                  <th scope="col">W</th>
+                  <th scope="col">L</th>
+                  <th scope="col">T</th>
+                  <th scope="col">PTS</th>
+                  <th scope="col">RUN DIFF</th>
+                </tr>
+              </thead>
+              <tbody id="standingsBody">
+                <tr><td colspan="8" class="loading-cell">Loading tournament data…</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-legend">
+            <span><i class="legend-star">★</i> Your favourite team</span>
+            <span>P = Played · W = Won · L = Lost · T = Tied</span>
+          </div>
+        </div>
+        <p class="table-note" id="tableMessage" role="status"></p>
+      </section>
+
+      <section class="section-block matches-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">ON THE STREET</p>
+            <h2>Match results</h2>
+          </div>
+          <span class="match-count" id="matchCount">— matches</span>
+        </div>
+        <div class="matches-grid" id="matchesGrid">
+          <p class="loading-cell">Loading match results…</p>
+        </div>
+      </section>
+
+      <section class="rules-panel">
+        <div class="rules-icon">📋</div>
+        <div>
+          <p class="eyebrow">HOW IT WORKS</p>
+          <h2>Simple rules. Big competition.</h2>
+          <p>A win earns 2 points, a tie earns 1 point and a loss earns 0 points. Teams are ranked by points, then run difference, then team name. Matches with missing scores are excluded until complete.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="#"><span class="brand-mark">🏏</span><span>Gully<span class="brand-light">League</span></span></a>
+      <p>Made for the love of street cricket.</p>
+      <span>© 2026 Gully League</span>
+    </footer>
+  </div>
+
+  <div class="modal-backdrop" id="welcomeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="welcome-modal">
+      <div class="modal-topline"><span class="brand-mark">🏏</span><span id="stepLabel">STEP 01 / 02</span></div>
+      <div class="progress-track"><span id="progressFill"></span></div>
+      <div id="nicknameStep">
+        <p class="eyebrow">BEFORE YOU ENTER THE FIELD</p>
+        <h2 id="modalTitle">What should<br>we call you?</h2>
+        <p class="modal-description">Every player deserves a name on the scoreboard.</p>
+        <label for="nicknameInput">YOUR NICKNAME</label>
+        <input id="nicknameInput" type="text" maxlength="24" placeholder="e.g. Cricket Champ" autocomplete="nickname">
+        <p class="input-error" id="nicknameError" aria-live="polite"></p>
+        <button class="primary-button" id="nicknameNext" type="button">Next step <span>→</span></button>
+      </div>
+      <div id="teamStep" hidden>
+        <p class="eyebrow">PICK YOUR SIDE</p>
+        <h2 id="teamModalTitle">Who are you<br>backing?</h2>
+        <p class="modal-description">Choose your favourite team. We’ll highlight them in the table.</p>
+        <label for="favouriteTeam">YOUR FAVOURITE TEAM</label>
+        <select id="favouriteTeam">
+          <option value="">Choose a team</option>
+        </select>
+        <p class="input-error" id="teamError" aria-live="polite"></p>
+        <div class="modal-actions">
+          <button class="back-button" id="backToNickname" type="button">Back</button>
+          <button class="primary-button" id="savePreferences" type="button">Show the table <span>→</span></button>
+        </div>
+      </div>
+      <p class="privacy-note">Your preferences stay in this browser only.</p>
+    </div>
+  </div>
+</body>
+</html>
