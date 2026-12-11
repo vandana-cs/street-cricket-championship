@@ -44,15 +44,6 @@ street-cricket-championship/
 
 ## AI tools used
 - ChatGPT: assisted with planning, drafting code and reviewing the implementation.
-- Add Claude Code or GitHub Copilot here only if you actually use it.
-
+  
 ## One thing I checked and fixed myself
 I checked the missing-score case: if either score is `null` or empty, the match is shown as **No data** and contributes nothing to played, won, lost, tied, points or run difference. The team without completed matches displays **no data** rather than misleading zeroes.
-
-## Publish with GitHub Pages
-1. Create a **public** repository, e.g. `street-cricket-championship`.
-2. Push all project files, preserving the folder structure.
-3. Open **Settings → Pages** in the repository.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then save.
-6. After publishing, your URL will look like `https://YOUR-USERNAME.github.io/street-cricket-championship/`.
